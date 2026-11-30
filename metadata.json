@@ -1,0 +1,6 @@
+{
+  "name": "Smartphone Sales Charts",
+  "description": "Interactive line, stacked area, and grouped bar charts comparing smartphone brand trends (2015-2023) with pure HTML and JavaScript starter code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
